@@ -1,3 +1,3 @@
 # manan
-this is my first repository
-this is formed by Abdul Manan
+This is my first repository.
+ This is formed by Abdul Manan.
